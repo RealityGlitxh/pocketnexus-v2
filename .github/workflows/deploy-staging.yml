@@ -118,7 +118,7 @@ jobs:
             || { echo "::error::Set repository variables STAGING_SUPABASE_URL, STAGING_SUPABASE_PUBLISHABLE_KEY, STAGING_SITE_URL"; exit 1; }
           case "$VITE_SUPABASE_URL" in *cdmzrsvwztndqfwzsumo*) echo "::error::Legacy production project"; exit 1;; esac
       - uses: pnpm/action-setup@fc06bc1257f339d1d5d8b3a19a8cae5388b55320 # v5.0.0 (v6 requires pnpm 11)
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: pnpm
